@@ -5,6 +5,8 @@
 
 *A guide to who I am, how I work, and how to work with me, whether you're on my team or not. My door is open to the whole organisation.*
 
+[Website](https://jiazhenxie.com/) | [LinkedIn](https://www.linkedin.com/in/jiazhen-xie/) | Sigma (running)
+
 ---
 
 ## 1. About Me
